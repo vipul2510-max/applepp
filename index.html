@@ -4,74 +4,98 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Payment Gateway Contact</title>
+
 <style>
-  body {
+body {
     margin: 0;
     height: 100vh;
     background: #ffffff;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: Arial, Helvetica, sans-serif;
-  }
+    font-family: "Segoe UI", Arial, sans-serif;
+}
 
-  .container {
+/* CONTAINER */
+.container {
     text-align: center;
-  }
+}
 
-  .logo {
-    max-width: 220px;
+/* LOGO */
+.logo {
+    max-width: 200px;
     margin-bottom: 40px;
-  }
+}
 
-  .buttons {
+/* BUTTON GROUP */
+.buttons {
     display: flex;
     flex-direction: column;
     gap: 15px;
     align-items: center;
-  }
+}
 
-  .btn {
+/* BUTTON BASE */
+.btn {
     display: inline-block;
-    width: 220px;
+    width: 240px;
     padding: 14px 0;
-    font-size: 18px;
-    font-weight: bold;
-    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
     text-decoration: none;
-    border-radius: 6px;
-    transition: background 0.3s;
-  }
+    border-radius: 4px;
+    transition: 0.3s;
+    border: 1px solid #000;
+    cursor: pointer;
+}
 
-  .btn.call {
-    background: #0070ba; /* PayPal blue */
-  }
+/* BLACK BUTTON */
+.btn.call {
+    background: #000;
+    color: #fff;
+}
 
-  .btn.call:hover {
-    background: #005ea6;
-  }
+.btn.call:hover {
+    background: #fff;
+    color: #000;
+}
 
-  .btn.contact {
-    background: #009cde; /* lighter PayPal blue */
-  }
+/* WHITE BUTTON */
+.btn.contact {
+    background: #fff;
+    color: #000;
+}
 
-  .btn.contact:hover {
-    background: #0086c2;
-  }
+.btn.contact:hover {
+    background: #000;
+    color: #fff;
+}
 </style>
+
+<script>
+function callNow() {
+    window.location.href = "tel:+18056694838";
+}
+</script>
+
 </head>
+
 <body>
 
 <div class="container">
-  <!-- Replace 'ppy.png' with your actual logo -->
-  <img src="apleee.png" alt="Potpon Logo" class="logo">
 
+  <!-- Logo -->
+  <img src="apleee.png" alt="Company Logo" class="logo">
+
+  <!-- Buttons -->
   <div class="buttons">
-    <!-- Replace with your actual phone number -->
+    <!-- Direct tel link -->
     <a href="tel:+18056694838" class="btn call">Call Us</a>
-    <!-- Replace '/contact' with your actual contact page URL -->
-    <a href="/contact" class="btn contact">+1(805)669-4838</a>
+
+    <!-- JS fallback button -->
+    <a onclick="callNow()" class="btn contact">+1 (805) 669-4838</a>
   </div>
+
 </div>
 
 </body>
